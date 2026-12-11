@@ -41,21 +41,24 @@ Scores: appeared X/20 · per-language split · own-site-ranked-first: N
 | Path | What |
 |---|---|
 | `SKILL.md` | The agent skill: triggers, step-by-step workflow, hard rules |
-| `templates/report-template.html` | Print-ready 3-page report template (HTML → PDF via WeasyPrint) |
+| `templates/report-template-en.html` / `report-template-zh.html` | Print-ready 3-page report template in English and Chinese (HTML → PDF via WeasyPrint) — bilingual delivery is the point: hand the owner the report in the language they read |
 | `references/question-bank.md` | How to design the 20 questions; TCM clinic example set; adapting to dental / legal / restaurants |
 | `references/pitch-playbook.md` | 30-second opener, live demo, price anchoring, boundaries |
 | `examples/sample-report.md` | Fully fictional worked example with sample data |
+| `examples/sample-report.html` / `.pdf` | The same fictional example, rendered — open it to see the exact 3-page output |
 
 ## Quick start
 
 1. Read `SKILL.md` and `references/question-bank.md`.
 2. Pick one business, write its 20 questions, run the searches, fill the table.
-3. Copy `templates/report-template.html`, replace the `{{PLACEHOLDERS}}`, render:
+3. Copy `templates/report-template-en.html` (or `-zh.html` for a Chinese-reading owner), replace the `{{PLACEHOLDERS}}`, render:
    ```bash
    pip install weasyprint
    python3 -m weasyprint report.html report.pdf
    ```
 4. Print it. Walk in. Hand it over. Demo two questions on your phone.
+
+Sample output — fictional plumbing & HVAC company "Maple Home Services", English report (Chinese template renders identically):
 
 ![Sample report page 1](docs/sample-report-1.png)
 

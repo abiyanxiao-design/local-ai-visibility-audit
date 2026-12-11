@@ -54,7 +54,7 @@ Patterns that recur:
 Frame it as *"the problem isn't your business, it's the layer that isn't connected"* — never "you're doing badly."
 
 ### 6. Generate the report
-Use `templates/report-template.html`: page 1 scores + three findings + conclusion, page 2 the 20-question table, page 3 why + next steps + your contact card + methodology footnote. Render with WeasyPrint. Verify pagination (no card split across pages, no orphan last page) and that any QR code actually scans.
+Use `templates/report-template-en.html` or `templates/report-template-zh.html` (same layout; pick the language the owner reads): page 1 scores + three findings + conclusion, page 2 the 20-question table, page 3 why + next steps + your contact card + methodology footnote. Render with WeasyPrint. Verify pagination (no card split across pages, no orphan last page) and that any QR code actually scans.
 
 Next-steps package examples: bilingual pages with independent URLs (`/zh`, `/en` — a same-URL language toggle is invisible to crawlers), service/price/FAQ pages answering the absent transactional questions, booking deep links or a lightweight booking-request form (notify owner by SMS/email, confirm into calendar), map-profile completion. Delivery in days; retest in 2–4 weeks with the identical 20 questions.
 
